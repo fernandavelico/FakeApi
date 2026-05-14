@@ -30,5 +30,11 @@
             "disciplinas":["Eletrônica Digital","Mecanismos Mecatrônicos"," Instalações Elétricas"],
             "carga-horaria":1600
         }
+    ],
+    "professores":[
+        {"id":1, "nome":"Molinari"},
+        {"id":2, "nome":"Rovilson"},
+        {"id":3, "nome":"Cidade"},
+        {"id":4, "nome":"Enildo"}
     ]
 }
